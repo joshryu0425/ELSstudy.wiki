@@ -21,6 +21,8 @@ Joshua Ryu; jhryu25@stanford.edu
   - normalize_betas.m
   - extract_ROI_betas.m  
 
+GLM in normalized space: [GLM_normspace](full-URL-of-wiki-page)
+
 older functions:
   - Build design matrix: build_designMat.m <br />
   - Run GLM on ROIs: GLM_analysis.m <br />
