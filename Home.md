@@ -17,6 +17,11 @@ Joshua Ryu; jhryu25@stanford.edu
   - Extract ROI: ROI_analysis.m; <br />
   
 ### GLM: <br />
+  - preprocess_spm
+  - normalize_betas.m
+  - extract_ROI_betas.m  
+
+older functions:
   - Build design matrix: build_designMat.m <br />
   - Run GLM on ROIs: GLM_analysis.m <br />
   - Plot ROI timectourses and GLM model: roi_plottimecourses.m <br />
