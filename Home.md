@@ -21,7 +21,7 @@ Joshua Ryu; jhryu25@stanford.edu
   - normalize_betas.m
   - extract_ROI_betas.m  
 
-GLM in normalized space: [GLM_normspace](full-URL-of-wiki-page)
+GLM in normalized space: [GLM_normspace](https://github.com/joshryu0425/ELSstudy/wiki/glm_normspace)
 
 older functions:
   - Build design matrix: build_designMat.m <br />
