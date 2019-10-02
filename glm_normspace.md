@@ -33,6 +33,7 @@ Contrasts created:
 8. anticipation of loss vs. loss outcome
 
 These values are stored in the contrast folder of the respective subject glm folders. 
+For instance, in: _/oak/stanford/groups/iang/users/lrborch/ELSReward/Data/T1/009-T1/glm_normSpace_
 
 In addition, in this step:
 * t-statistics map are create for the unnormalized beta values, via courtesy of spm contrast manager.
