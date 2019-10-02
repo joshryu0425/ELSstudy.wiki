@@ -39,4 +39,13 @@ In addition, in this step:
 * t-statistics map are create for the unnormalized beta values, via courtesy of spm contrast manager.
 * The same files are created for the subject space glm results.
 
+scripts: **generateContrast.sh** is used to generate contrasts for both normalized and individual space.
+
+## Group SPM
+Implemented in **secondlevel.m**
+
+Here, we collect all the contrast conditions and run a group GLM using the summary statistics approach.
+
+
+
 
