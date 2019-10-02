@@ -4,13 +4,18 @@ The advantage of using the normalized space from the voxel-wise statistical comp
 
 ## Preprocessing
 Implemented in **preprocessing_spm.m**
+
 For each subject, we coregister the individual images to their structural images, which we warp into the MNI space. Then, to mitigate the effects of the spatial warping, we smooth the images with a kernel (6mm isotropic).
 
 ## Normalizing the beta values
-Implemented in **normalize_betas.m **
-SPM does not initially normalize the beta values. 
+Implemented in **normalize_betas.m**
 
-Script **script_190920.m** and **extract_beta.sh** normalizes the betas in both individual space and the normalized space. The script also extracts the rois from the individual space. 
+Note that SPM does not initially normalize the beta values, thus I normalize the beta values in two ways:
+1. SNR.
+2. Percent change. 
+
+Scripts used:
+**script_190920.m** and **extract_beta.sh** normalizes the betas in both individual space and the normalized space. The script also extracts the rois from the individual space. 
  
 ## Generating contrasts
 Implemented in **generateContrasts.m**
