@@ -34,9 +34,10 @@ Group level:
   - Extract ROI: ROI_analysis.m; <br />
   
 ### GLM: <br />
-  - preprocess_spm
+  - preprocess_spm.m
   - normalize_betas.m
   - extract_ROI_betas.m  
+  - secondlevel.m  
 
 GLM in normalized space: [GLM_normspace](https://github.com/joshryu0425/ELSstudy/wiki/glm_normspace)
 
