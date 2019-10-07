@@ -16,7 +16,7 @@ Subject level:
   * **/rois/** folder contains the beta values for each rois.
 
 Group level:
-**basedirectory/[GroupAnalyses]/[Date]/glm_normSpace**: contains the t-statistics across the subject beta value contrasts. 
+* **basedirectory/[GroupAnalyses]/[Date]/glm_normSpace**: contains the t-statistics across the subject beta value contrasts. 
 
 
 ## Codes for analysis: <br />
