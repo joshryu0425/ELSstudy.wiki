@@ -3,7 +3,7 @@ fMRI analysis for the ELS KIDMID task <br />
 Joshua Ryu; jhryu25@stanford.edu
 
 ## Directories (where things are)
-All the data and analysis are stored in oak (//oak-smb-iang.stanford.edu/groups). Base directory for the different operating systems used for the analysis are in setbasepath.m
+All the data and analysis are stored in oak (//oak-smb-iang.stanford.edu/groups).
 
 Base directory for the data: //oak-smb-iang.stanford.edu/groups/users/lrborch/ELSReward/Data
 
@@ -64,3 +64,9 @@ older functions:
 
 ### utility
    - CheckAnalysisProgress
+
+## Set up the codes to run your code on different computers:
+Go to setbasepath.m and set the basedir to according to the path for the computer you are running the analysis. 
+The path is going to depend on how you mounted the drives on the computer and where your data is.
+Keep the file structure consistent with the original. 
+
