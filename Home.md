@@ -18,7 +18,7 @@ Subject level:
 Group level:
 * **basedirectory/[GroupAnalyses]/[Date]/glm_normSpace**: contains the t-statistics across the subject beta value contrasts. 
 
-Each date contains different number of subjects, depending on the inclusion/exclusion criteria.
+Each date refers to the data of the analysis and contains different number of subjects, depending on the inclusion/exclusion criteria.
 
 ## Codes for analysis: <br />
 
