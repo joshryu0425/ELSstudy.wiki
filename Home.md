@@ -2,7 +2,7 @@
 fMRI analysis for the ELS KIDMID task <br />
 Joshua Ryu; jhryu25@stanford.edu
 
-## Directories. where things are
+## Directories (where things are)
 All the data and analysis are stored in oak (//oak-smb-iang.stanford.edu/groups)
 Base directory for the data: //oak-smb-iang.stanford.edu/groups/users/lrborch/ELSReward/Data
 Base directory for the different operating systems used for the analysis are in setbasepath.m
@@ -18,6 +18,7 @@ Subject level:
 Group level:
 * **basedirectory/[GroupAnalyses]/[Date]/glm_normSpace**: contains the t-statistics across the subject beta value contrasts. 
 
+Each date contains different number of subjects, depending on the inclusion/exclusion criteria.
 
 ## Codes for analysis: <br />
 
