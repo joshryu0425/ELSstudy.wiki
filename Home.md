@@ -3,20 +3,20 @@ fMRI analysis for the ELS KIDMID task <br />
 Joshua Ryu; jhryu25@stanford.edu
 
 ## Directories (where things are)
-All the data and analysis are stored in oak (//oak-smb-iang.stanford.edu/groups)
+All the data and analysis are stored in oak (//oak-smb-iang.stanford.edu/groups). Base directory for the different operating systems used for the analysis are in setbasepath.m
+
 Base directory for the data: //oak-smb-iang.stanford.edu/groups/users/lrborch/ELSReward/Data
-Base directory for the different operating systems used for the analysis are in setbasepath.m
 
 Subject level:
-* Preprocessing: **basedirectory/[T1 or Tk1]/[subjId]/spm**
-* GLM in normalized space: **basedirectory/[T1 or Tk1]/[subjId]/glm_normSpace**
+* Preprocessing: **base/[T1 or Tk1]/[subjId]/spm**
+* GLM in normalized space: **base/[T1 or Tk1]/[subjId]/glm_normSpace**
   * **/contrasts/** folder contains the contrast images.
-* GLM in subject space: basedirectory/[T1 or Tk1]/[subjId]/glm_nsubjSpace
+* GLM in subject space: base/[T1 or Tk1]/[subjId]/glm_nsubjSpace
   * **/contrasts/** folder contains the contrast images.
   * **/rois/** folder contains the beta values for each rois.
 
 Group level:
-* **basedirectory/[GroupAnalyses]/[Date]/glm_normSpace**: contains the t-statistics across the subject beta value contrasts. 
+* **base/[GroupAnalyses]/[Date]/glm_normSpace**: contains the t-statistics across the subject beta value contrasts. 
 
 Each date refers to the data of the analysis and contains different number of subjects, depending on the inclusion/exclusion criteria.
 
