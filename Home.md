@@ -43,7 +43,7 @@ Each date refers to the data of the analysis and contains different number of su
 
 GLM in normalized space: [GLM_normspace](https://github.com/joshryu0425/ELSstudy/wiki/glm_normspace)
 
-older functions:
+## older functions
   - Build design matrix: build_designMat.m <br />
   - Run GLM on ROIs: GLM_analysis.m <br />
   - Plot ROI timectourses and GLM model: roi_plottimecourses.m <br />
