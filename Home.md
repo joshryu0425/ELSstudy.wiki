@@ -38,7 +38,8 @@ Each date refers to the data of the analysis and contains different number of su
   - preprocess_spm.m
   - normalize_betas.m
   - extract_ROI_betas.m  
-  - secondlevel.m  
+  - secondlevel.m
+  - collectBeta_xsubjs.m 
 
 GLM in normalized space: [GLM_normspace](https://github.com/joshryu0425/ELSstudy/wiki/glm_normspace)
 
