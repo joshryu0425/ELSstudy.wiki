@@ -43,29 +43,6 @@ Each date refers to the data of the analysis and contains different number of su
 
 GLM in normalized space: [GLM_normspace](https://github.com/joshryu0425/ELSstudy/wiki/glm_normspace)
 
-## older functions
-  - Build design matrix: build_designMat.m <br />
-  - Run GLM on ROIs: GLM_analysis.m <br />
-  - Plot ROI timectourses and GLM model: roi_plottimecourses.m <br />
-  - Statistical maps for each subject: is_ContrastMaps.m <br />
-    - SPM map, filtering based on R-squared or t-value <br />
-    - Beta histograms: distribution of betas for each ROI. <br />
-    - percent variance explained histogram <br />
-  - Plotting function (using SPM): vis_ContrastMaps_plot.m <br />
-    - Needs the plotting folder and SPM12 <br />
-    
-### Functional connectivity: <br />
-  - Analysis: fConn_analysis.m <br />
-  - Plotting: fConn_analysis_plot.m <br />
-  
-### Group analysis: <br />
-  - Second-level analysis for contrasts: group_analysis.m <br />
-  - Second-level analysis for connectivity: group_analysis_fConn.m <br />
-  - Bar plots: group_plotResults.m <br />
-
-### utility
-   - CheckAnalysisProgress
-
 ## Set up the codes to run your code on different computers:
 Go to setbasepath.m and set the basedir to according to the path for the computer you are running the analysis. 
 The path is going to depend on how you mounted the drives on the computer and where your data is.
