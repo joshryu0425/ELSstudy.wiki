@@ -21,6 +21,8 @@ Group level:
 Each date refers to the data of the analysis and contains different number of subjects, depending on the inclusion/exclusion criteria.
 
 ## Codes for analysis: <br />
+Diagram of pipeline:  ![pipeline](https://github.com/joshryu0425/ELSstudy/blob/master/proj/204b/figures/204b_2019JL_fig2_pipeline.png)
+
 
 ### Preprocessing <br />
   - SPM: prep_coregSPM.sh;  preprocessing_spm.m<br />
@@ -35,13 +37,13 @@ Each date refers to the data of the analysis and contains different number of su
   - Extract ROI: ROI_analysis.m; <br />
   
 ### GLM: <br />
+GLM in normalized space: [GLM_normspace](https://github.com/joshryu0425/ELSstudy/wiki/glm_normspace)
   - preprocess_spm.m
   - normalize_betas.m
   - extract_ROI_betas.m  
   - secondlevel.m
   - collectBeta_xsubjs.m 
 
-GLM in normalized space: [GLM_normspace](https://github.com/joshryu0425/ELSstudy/wiki/glm_normspace)
 
 ## Set up the codes to run your code on different computers:
 Go to setbasepath.m and set the basedir to according to the path for the computer you are running the analysis. 
