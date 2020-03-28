@@ -43,6 +43,7 @@ GLM in normalized space: [GLM_normspace](https://github.com/joshryu0425/ELSstudy
   - extract_ROI_betas.m  
   - secondlevel.m
   - collectBeta_xsubjs.m 
+  - corrMap.m
 
 
 ## Set up the codes to run your code on different computers:
